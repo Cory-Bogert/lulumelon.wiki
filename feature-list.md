@@ -20,14 +20,16 @@ Feature List
 * Without being logged in a user cannot access the wishlist of the users or others
 * Logged in a user can create, update, view, and delete any items to a wishlist
 
+## 5. Comments 
+* A logged in user can create, update, and delete comments on any reviews
+* A logged out user can read comments associated with reviews
 
-## 5. Search (read only)
+
+## 6. Bonus-Search (read only)
 * Without being logged in a user can type into a search bar and be redirected to a page of resulted items.
 
 
-## 6. Bonus-Comments 
-* A logged in user can create, update, and delete comments on any reviews
-* A logged out user can read comments associated with reviews
+
 
 
 
