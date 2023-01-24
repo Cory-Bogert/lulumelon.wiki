@@ -20,6 +20,13 @@ comment
 ![image](https://user-images.githubusercontent.com/104010694/214367724-4f47f4f9-8df3-43dd-96d4-b35df8cd5ca2.png)
 ![image](https://user-images.githubusercontent.com/104010694/214367851-813c3409-4088-431f-b113-766b4602ab5f.png)
 
+wishlist
+![image](https://user-images.githubusercontent.com/104010694/214368015-5dc77ae1-92fe-45f8-9bb5-652df3cfc4e3.png)
+![image](https://user-images.githubusercontent.com/104010694/214368079-41569a87-e818-40d3-a59c-21ab41305609.png)
+
+
+
+
 
 
 
