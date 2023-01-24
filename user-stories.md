@@ -94,58 +94,17 @@
 * I can click "Delete" to permanently delete a Review I have posted.
 
 
-## 
-
-### Create Rewards
-
-* As a Project owner, I want to be able to create Rewards to users that pledge to my Project.
-  * When I'm on the `/createreward/:projectId' page:
-    * I can create and submit a new reward to the reward page:
-      * So that I can incentivise other users to pledge to my project.
 
 
-### Viewing Rewards
+## Search
 
-* As a logged in/out user, I want to be able to view all of the Rewards associated with any particular project.
-  * When I'm on the `/profile/:rewardId/rewards` page:
-    * I can view all of the Rewards:
-      * So that I can read all of the tiers for different amounts pledged.
-      
-
-### Updating Rewards
-
-* As a logged in user, I want to be able to edit my Rewards by clicking an Edit button .
-  * When I'm on the `/profile/:rewardId/rewards`:
-    * I can click "Edit" to make permanent changes to the Rewards I have posted.
-      * So that I can fix any errors I make in my Rewards.
-
-### Deleting Rewards
-
-* As a logged in user, I want to be able to delete my Rewards by clicking a Delete button associated with the Project.
-  * When I'm on the `/profile/:rewardId/rewards`:
-    * I can click "Delete" to permanently delete any Rewards I have posted.
-      * So that if I realize I dont want a certain tier of Rewards I can remove them.
-
-## 
+* As a logged in/out user, I want to be able to search for different items.
+  * While on any page I should be able to search for any items
 
 
-
-### Search and Filter
-
-* As a logged in/out user, I want to be able to search for different projects.
-  * When I'm on the `/` page:
-    * On click I should be able to search for any project :
-      * So that I can find particular projects I may be interested in.
-
-* As a logged in/out user, I want to be able to filter projects on predefined categories.
-  * When I'm on the `/` page:
-    * On click I should be able to filter all projects of a certain category :
-      * So that I can find particular projects I may be interested in.
 
 ### Profile Page
 
 * As a logged in user, I want to be able to view my profile page.
-  * When I'm on the `/profile` page:
-    * On click I should be able to see my created projects and pledges associated with other projects :
-      * So that I can view or edit all associated projects.
+
       
