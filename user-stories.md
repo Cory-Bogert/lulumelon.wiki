@@ -42,71 +42,57 @@
 
 ## Cart
 
-### Create
+### Create Cart
 
-* As a logged in user, I want to be able to create new projects.
-  * When I'm on the `/createproject' page:
-    * I can create and submit a new project to the main page:
-      * So that I can have my project potentially funded.
+* As a logged in user, I want to be able to add items to shopping cart.
 
 
-### Viewing Projects
+### Read Cart
 
-* As a logged in/out user, I want to be able to view all of the most recent projects posted.
-  * When I'm on the `/discover` page:
-    * I can view all of the projects available to fund or that were funded:
-      * So that I can read and interact with all of the projects listed.
-      
-* As a logged in/out user, I want to be able to view a single project and its updates and comments.
-  * When I'm on the `/projects/:projectId` page:
-    * I can view the content of the Project, as well as the associated comments and updates.
-      * So that I can read the project details and interact with the comments when logged in.
+* As a logged in, I want to be able to view all of the items in the shopping cart.
+* I would like to have easy access to the cart at any point on the website
+   
 
-### Updating Projects
+### Update Cart
 
-* As a logged in user, I want to be able to edit my Projects by clicking an Edit button associated with the Project.
-  * When I'm on the `/editproject/:projectId`:
-    * I can click "Edit" to make permanent changes to Project I have posted.
-      * So that I can fix any errors I make in my Project.
+* As a logged in user, I want to be able to edit my Cart to alter sizes/colors.
+* I can click "Edit" to make permanent changes to Cart so I can fix any mistakes made.
 
-### Deleting Project
 
-* As a logged in user, I want to be able to delete my Project by clicking a Delete button associated with the Project.
-  * When I'm on the `/editproject/:projectId`:
-    * I can click "Delete" to permanently delete a Project I have posted.
-      * So that when I realize my project may not be funded or any other issue arises I can delete my project.
+### Deleting Cart
+
+* As a logged in user, I want to be able to delete my items in my Cart by clicking a Delete button associated with each item.
+* I can click "Delete" to permanently delete an item I have added.
+
 
 ## 
 
-### Create Pledge
+## Reviews
 
-* As a logged in user, I want to be able to create new pledges to other users projects.
-  * When I'm on the `/projects/:projectId/createpledges` page:
-    * I can create and submit a new pledge to the project page:
-      * So that I can fund others projects that I beleive in.
+### Create
+
+* As a logged in user, I want to be able to create new reviews to any purchased items.
+* So that I can voice my opinion on the item.
 
 
-### Viewing Pledges
+### Viewing
 
-* As a logged in user, I want to be able to view all of the most recent projects I Pledged to.
-  * When I'm on the `/profile/pledges` page:
-    * I can view all of the projects I have pledged to:
-      * So that I can read and interact with all of the projects listed.
+* As a logged in/out user, I want to be able to view all of the reviews associated with any item.
+* I can view all of the reviews I have written:
+* So that I can read and interact with all of the reviews created.
       
 
-### Updating Pledges
+### Updating Reviews
 
-* As a logged in user, I want to be able to edit my Pledges by clicking an Edit button associated with the Pledge to the associated project.
-  * When I'm on the `/projects/:projectId/editpledges/pledgeId`:
-    * I can click "Edit" to make permanent changes to Pledge I have posted.
-      * So that I can fix any errors I make in my Pledge.
+* As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review.
+* I can click "Edit" to make permanent changes to any Review I have posted.
+* So that I can fix any errors I make in my Review.
 
-### Deleting Pledge
+### Deleting Reviews
 
-* As a logged in user, I want to be able to delete my Pledge by clicking a Delete button associated with the Project.
-  * When I'm on the `/profile/pledges`:
-    * I can click "Delete" to permanently delete a Pledge I have posted.
-      * So that if I realize I dont want to pledge anymore to a particular project I can cancel the pledge.
+* As a logged in user, I want to be able to delete my Review
+* I can click "Delete" to permanently delete a Review I have posted.
+
 
 ## 
 
